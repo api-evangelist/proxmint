@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Proxmint sells residential, datacenter and mobile HTTP proxies billed by the gigabyte. With over 90 million IPs across 195+ countries, they offer pay‑as‑you‑go pricing, no subscriptions, and traffic that never expires. Ideal for web scraping, automation, and geo‑targeted requests.
+Proxmint provides residential, datacenter, and mobile HTTP proxies with a global network spanning over 90 million IPs in more than 195 countries. Their pay‑as‑you‑go pricing model eliminates subscriptions, offering unlimited traffic that never expires. The service is tailored for web scraping, automation, and geo‑targeted requests, delivering reliable, high‑performance proxy solutions for developers and businesses alike.
 
 **Areas:** Company · Proxy · WebScraping · Billing · GeoTargeting
 
@@ -72,13 +72,44 @@ Proxmint sells residential, datacenter and mobile HTTP proxies billed by the gig
 
 Everything profiled for Proxmint is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/proxmint/](https://apis.io/providers/proxmint/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (3)
 
-- [Proxmint API](https://apis.io/apis/proxmint/proxmint-api/) — Proxy API providing free proxy list, IP geolocation, and customer account operations.
+- [Proxmint Customer API](https://apis.io/apis/proxmint/proxmint-customer-api-api/) — The Customer API API from Proxmint — 5 operation(s) for customer api.
+- [Proxmint Free proxies API](https://apis.io/apis/proxmint/proxmint-free-proxies-api/) — The Free proxies API from Proxmint — 1 operation(s) for free proxies.
+- [Proxmint Geolocation API](https://apis.io/apis/proxmint/proxmint-geolocation-api/) — The Geolocation API from Proxmint — 1 operation(s) for geolocation.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Proxmint Agentic Access](https://apis.io/agentic-access/proxmint/proxmint-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/proxmint/proxmint-account/)
+- [Check](https://apis.io/schemas/proxmint/proxmint-check/)
+- [GeoIp](https://apis.io/schemas/proxmint/proxmint-geo-ip/)
+- [Pricing](https://apis.io/schemas/proxmint/proxmint-pricing/)
+- [Proxies](https://apis.io/schemas/proxmint/proxmint-proxies/)
+- [ProxiesRequest](https://apis.io/schemas/proxmint/proxmint-proxies-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Proxmint Context](https://apis.io/jsonld/proxmint/proxmint-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Proxmint API Rules](https://apis.io/rules/proxmint/proxmint-rules/)
 
 #### Security (3)
 
@@ -109,29 +140,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.2** — thin · rubric 0.27.0 · scored 2026-11-11
+**Kin Score 60.3** — strong · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 0.0 |
-| Contract governance | 16.4 |
-| Operational transparency | 26.3 |
+| Discoverability | 75.0 |
+| Contract quality | 63.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 51.7 |
-| Access clarity | 73.2 |
+| Access clarity | 59.1 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 57.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | unknown |
@@ -141,10 +172,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
